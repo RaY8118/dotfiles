@@ -34,6 +34,7 @@ export PATH=$HOME/.npm-global/bin:$PATH
 export PATH="$BUN_INSTALL/bin:$PATH"
 export PATH=$PATH:$GOPATH/bin
 export PATH=$PATH:/home/parth/.local/share/nvim/mason/bin
+export PATH="$HOME/.cargo/bin:$PATH"
 
 
 ### Aliases ###
@@ -97,3 +98,11 @@ if [ -f '/home/parth/downloads/google-cloud-sdk/path.zsh.inc' ]; then . '/home/p
 
 # The next line enables shell command completion for gcloud.
 if [ -f '/home/parth/downloads/google-cloud-sdk/completion.zsh.inc' ]; then . '/home/parth/downloads/google-cloud-sdk/completion.zsh.inc'; fi
+
+# bun completions
+[ -s "/home/parth/.bun/_bun" ] && source "/home/parth/.bun/_bun"
+
+# opencode
+export PATH=/home/parth/.opencode/bin:$PATH
+
+# bindkey -v

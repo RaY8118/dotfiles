@@ -17,7 +17,7 @@ This repository contains my personal dotfiles for various tools and applications
 ### Visual Studio Code
 
 - **File:** `vscode/keybindings.json`
-- **Description:** Defines custom keybindings for Visual Studio Code, focusing on file tree navigation, buffer navigation, refactoring, and terminal management.
+- **Description:** Defines custom keybindings for Visual Studio Code, focusing on file tree navigation, buffer navigation, refactoring, LSP actions, pickers/search, diagnostics, git hunk navigation, and terminal management.
 
 ### WezTerm
 
