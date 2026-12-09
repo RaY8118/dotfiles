@@ -1,0 +1,7 @@
+bare
+core20
+core22
+core24
+gtk-common-themes
+k6
+snapd
